@@ -1,0 +1,11 @@
+:root{color-scheme:dark}
+body{margin:0;background:#0B1218;color:#E8ECF1;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:40rem;margin:0 auto;padding:1.5rem 1.25rem 3rem}
+nav{max-width:40rem;margin:0 auto;padding:1rem 1.25rem 0;font-size:.95rem}
+a{color:#F8BE78} h1{font-size:1.7rem;line-height:1.25} h2{font-size:1.2rem;margin-top:2.2rem;color:#F8BE78} h3{font-size:1.05rem;margin-bottom:.2rem}
+h3+p{margin-top:0} li{margin-bottom:.45rem}
+.logo{display:block;width:min(320px,80%);margin:1.5rem auto}
+.game{display:flex;gap:1rem;align-items:center;background:#141f2a;border-radius:16px;padding:1rem}
+.game img{width:88px;height:88px;border-radius:20px}
+footer{text-align:center;color:#8794a3;font-size:.9rem;padding:1rem}
+.game+.game{margin-top:.8rem}
